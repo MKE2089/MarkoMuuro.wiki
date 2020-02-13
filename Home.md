@@ -10,7 +10,7 @@ Käyttöjärjestelmänä Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin 
 | User Full Name | Marko Muuro |
 | User Name | markom |
 | User Password | Q2werty |
-| Desktop Envinronment | Gnome |
+| Desktop Environment | KDE Plasma |
 
 ## VMWare Tools
 VMWare Tools:in asennus ei onnistu 10.2 versioon, puuttuvien kirjastojen takia. Tästä syystä asennettin Open VM Tools.
@@ -20,4 +20,9 @@ apt-get update
 apt-get install open-vm-tools
 ```
 # EDB PostgreSQL
+Koneeseen asennettiin PostgreSQL, versio 11 jakelun virallisesta repositoriosta.
+
+```
+apt-get install postgresql-11
+```
 
