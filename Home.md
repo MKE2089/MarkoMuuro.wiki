@@ -37,7 +37,23 @@ psql -c "alter user postgres with password 'Q2werty'"
 ALTER ROLE
 
 ## pgAdmin 4 pääkäyttäjätyökalu
-Pääkäuyttötoimia varten koneeseen asennettiin PgAdmin 4 ja Apache 2 web-palvelin.
+Pääkäyttötoimia varten koneeseen asennettiin PgAdmin 4 ja Apache 2 web-palvelin.
 Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liittyvät salausavaimet:
 
+```
+apt-get install curl ca-certificates gnupg
+curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+
+```
+Muokataan pgdg.list-tiedostoa komennolla
+nano /etc/apt/sources.list.d/pgdg.list
+
+Lisätään, seurava rivi, tallenetaan ja suljetaan,
+```
+deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
+```
+Pakollinen päivitys, web-palvelimen ja pääkäyttötyökalun asennus käynnistetään:
+``` 
+apt-get update
+apt-get install pgadmin4  pgadmin4-apache2
 ```
