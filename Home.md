@@ -23,6 +23,21 @@ apt-get install open-vm-tools
 Koneeseen asennettiin PostgreSQL, versio 11 jakelun virallisesta repositoriosta.
 
 ```
+apt-get update
 apt-get install postgresql-11
 ```
 
+## Pääkäyttäjän salasana-määritys
+Asennus EI luo pääkäyttäjälle salasanaa. Se määritellään seuraavasti:
+
+```
+su
+su - postgres
+psql -c "alter user postgres with password 'Q2werty'"
+ALTER ROLE
+
+## pgAdmin 4 pääkäyttäjätyökalu
+Pääkäuyttötoimia varten koneeseen asennettiin PgAdmin 4 ja Apache 2 web-palvelin.
+Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liittyvät salausavaimet:
+
+```
