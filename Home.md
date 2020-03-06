@@ -45,11 +45,14 @@ Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liittyvät sala
 apt-get install curl ca-certificates gnupg
 curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
 ```
-```
-Muokataan pgdg.list-tiedostoa komennolla
-nano /etc/apt/sources.list.d/pgdg.list
 
-Lisätään, seurava rivi, tallenetaan ja suljetaan,
+Muokataan pgdg.list-tiedostoa komennolla
+```
+nano /etc/apt/sources.list.d/pgdg.list
+```
+
+Lisätään seuraava rivi, tallenetaan ja suljetaan:
+
 ```
 deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ```
