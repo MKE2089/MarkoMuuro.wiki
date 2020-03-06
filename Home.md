@@ -35,6 +35,7 @@ su
 su - postgres
 psql -c "alter user postgres with password 'Q2werty'"
 ALTER ROLE
+```
 
 ## pgAdmin 4 pääkäyttäjätyökalu
 Pääkäyttötoimia varten koneeseen asennettiin PgAdmin 4 ja Apache 2 web-palvelin.
