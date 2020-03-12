@@ -42,12 +42,13 @@ Asennushakemisto
 Tietokantapalvelin: /usr/share/posgrersql/11/
 Asetukset: etc/
 ```
-Tehty muutokset tiedostoon pg_hba.conf kansiossa etc/posgresql/11/main/
+## Tehty muutokset tiedostoon pg_hba.conf kansiossa etc/posgresql/11/main/
+
 Lisätty rivit loppuun:
+```
 "# Allow LAN connections to all databases"
 "host   all    all   192.168.222.0/24   md5"
-
-
+```
 ## pgAdmin 4 pääkäyttäjätyökalu
 Pääkäyttötoimia varten koneeseen asennettiin PgAdmin 4 ja Apache 2 web-palvelin.
 Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liittyvät salausavaimet:
