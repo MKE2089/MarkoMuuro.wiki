@@ -61,3 +61,9 @@ Pakollinen päivitys, web-palvelimen ja pääkäyttötyökalun asennus käynnist
 apt-get update
 apt-get install pgadmin4  pgadmin4-apache2
 ```
+## PostGIS-paikkatietolaajennus
+Paikkatietojen ja funktioiden käyttö edellyttää PostGIS-laajennuksen asentamisen.
+```
+sudo apt update
+sudo apt install postgis postgresql-11-postgis-2.5
+``
