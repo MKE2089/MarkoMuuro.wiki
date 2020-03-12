@@ -66,4 +66,4 @@ Paikkatietojen ja funktioiden käyttö edellyttää PostGIS-laajennuksen asentam
 ```
 sudo apt update
 sudo apt install postgis postgresql-11-postgis-2.5
-``
+```
