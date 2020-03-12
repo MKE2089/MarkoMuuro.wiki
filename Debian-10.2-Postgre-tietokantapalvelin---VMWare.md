@@ -44,8 +44,8 @@ Asetukset: etc/
 ```
 Tehty muutokset tiedostoon pg_hba.conf kansiossa etc/posgresql/11/main/
 Lisätty rivit loppuun:
-# Allow LAN connections to all databases
-host   all    all   192.168.222.0/24   md5
+"# Allow LAN connections to all databases"
+"host   all    all   192.168.222.0/24   md5"
 
 
 ## pgAdmin 4 pääkäyttäjätyökalu
