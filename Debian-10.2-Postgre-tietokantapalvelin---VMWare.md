@@ -2,7 +2,7 @@
 Käyttöjärjestelmänä Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
-|---|---|
+|---|---|---|
 | Host name | postgres |
 | Network | firma.intra |
 | Super User | root |
