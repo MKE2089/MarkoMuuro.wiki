@@ -1,9 +1,9 @@
 # Peruskäyttöjärjestelmän asennus
-Käyttöjärjestelmänä Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
+Käyttöjärjestelmänä Debian 10.3. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
 |---|---|
-| Host name | postgres |
+| Host name | DebianWeb |
 | Network | firma.intra |
 | Super User | root |
 | Super User Password | Q2werty |
