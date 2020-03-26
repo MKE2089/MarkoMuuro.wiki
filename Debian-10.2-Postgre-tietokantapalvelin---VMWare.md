@@ -2,7 +2,7 @@
 Käyttöjärjestelmänä Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
-|---|---|---|
+|---|---|
 | Host name | postgres |
 | Network | firma.intra |
 | Super User | root |
@@ -10,7 +10,8 @@ Käyttöjärjestelmänä Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin 
 | User Full Name | Marko Muuro |
 | User Name | markom |
 | User Password | Q2werty |
-| Desktop Environment | KDE Plasma | Gnome | Mate |
+| Desktop Environment | KDE Plasma | 
+|---|Gnome | Mate |
 
 ## VMWare Tools
 VMWare Tools:in asennus ei onnistu 10.2 versioon, puuttuvien kirjastojen takia. Tästä syystä asennettin Open VM Tools.
