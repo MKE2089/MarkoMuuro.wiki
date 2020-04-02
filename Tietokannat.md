@@ -91,6 +91,7 @@ COMMENT ON DATABASE tyoajanseuranta
     IS 'Sovellus mikrotuen työtuntien seuraantaan';
 ```
 ## Taulut
+### Henkilö
 ```
 -- Table: public.henkilo
 
