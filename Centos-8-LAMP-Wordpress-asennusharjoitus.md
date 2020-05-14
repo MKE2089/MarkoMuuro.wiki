@@ -105,19 +105,6 @@ Vaihdetaan **wordpress**-kansio ja sen sisällön omistajuus ja ryhmä Apachelle
 chown -Rf apache:apache ./wordpress/
 ```
 
-Annetaan SELinuxin säädöt
-
-```
-semanage fcontext -a -t httpd_sys_rw_content_t \
-"/var/www/wordpress(/.*)?"
-```
-
-Otetaan SELinuxin muutokset käyttöön
-
-```
-restorecon -Rv /var/www/wordpress
-```
-
 ### Luodaan uusi Apachen konfiguraatiotiedosto **wordpress.conf** Wordpress:ille vi:llä
 
 Lisätään seuraavat rivit:
@@ -150,11 +137,11 @@ Kun sivu latautuu tehdään, admin-asetukset seuraavilla tiedoilla;
 
 | Kenttä | Asetus |
 |------- | ------ |
-| Database Name | **wordpress ** |
-| Username | **wordpress ** |
-| Password | **secret ** |
-| Database Host | **localhost ** |
-| Table Prefix | **wp_** |
+| Database Name | wordpress |
+| Username | wordpress |
+| Password | secret |
+| Database Host | localhost |
+| Table Prefix | wp_ |
 
 .. ja lopuksi **"Submit"**
 
@@ -162,11 +149,11 @@ Seuraavaksi muita vaihtoehtoja ei ole, joten "Run the Installation". Asennusikku
 
 | Kenttä | Asetus |
 | ------ | ------ |
-| Site Title | **Markon Wordress** |
-| Username | **admin** |
-| Password | **Q2werty** |
-| Confirm password | **Rasti päälle** koska salasana on heikko |
-| Your Email | **Valitsemasi sähköpostiosoite** |
-| Search Engine Visibilty | **Rasti päälle** (ei välttämättä vaikutusta) |
+| Site Title | Markon Wordress |
+| Username | admin |
+| Password | Q2werty |
+| Confirm password | Rasti päälle koska salasana on heikko |
+| Your Email | Valitsemasi sähköpostiosoite |
+| Search Engine Visibilty | Rasti päälle (ei välttämättä vaikutusta) |
 
 Lopuksi **"Install Wordpress"** ja jos kaikki on ok saat **"Success"**-sivun josta voi kirjautua sisään.
