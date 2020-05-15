@@ -155,7 +155,7 @@ Lopuksi **"Install Wordpress"** ja jos kaikki on ok saadaan **"Success"**-sivu, 
 
 ## Tehdään portille 80 ja Webmin:iä varten portille 10000 reiät
 
-Avataan firewalld:n graafinen liittymä ja RICH RULES-välilehdellä lisätään uudet säännöt.
+Avataan firewalld:n graafinen liittymä ja RICH RULES-välilehdellä lisätään uudet säännöt. Koska web-portti 80 ei ole oletuksena auki, sille pitää tehdä reikä.
 
 Portti 80:
 
@@ -163,7 +163,7 @@ Portti 80:
 | ------ | ------ |
 | IPv4/IPv6 | IPv4 |
 
-Testataan fyysisellä koneen selaimella, "ulkoapäin", sivuston toimivuus.
+Testataan fyysisen koneen selaimella sivuston toimivuus, "ulkoapäin". Seuraavaksi tarvitaan Webmin:ille pääsy, joten puhkotaan sille reikä porttiin 10000.
 
 Portti 10000:
 | Kenttä | Asetus |
@@ -174,6 +174,6 @@ Asennetaan hallintatyökalut **Webmin** ja **PHPadmin**.
 
 # Webmin asennus
 
-Testataan vielä että Webmin toimii ok, portissa 10000.
+Testataan vielä että Webmin toimii ok, siis portissa 10000.
 
 # PHPadmin asennus
