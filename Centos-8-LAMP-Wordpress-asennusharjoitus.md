@@ -157,6 +157,13 @@ Lopuksi **"Install Wordpress"** ja jos kaikki on ok saadaan **"Success"**-sivu, 
 
 Avataan firewalld:n graafinen liittymä ja RICH RULES-välilehdellä lisätään uudet säännöt.
 
+Portti 80:
+
+| Kenttä | Asetus |
+| ------ | ------ |
+| IPv4/IPv6 | IPv4 |
+
+Portti 10000:
 | Kenttä | Asetus |
 | ------ | ------ |
 | IPv4/IPv6 | IPv4 |
