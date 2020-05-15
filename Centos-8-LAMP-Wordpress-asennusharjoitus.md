@@ -208,7 +208,7 @@ mirrorlist=https://download.webmin.com/download/yum/mirrorlist
 enabled=1
 ```
 
-### Haetaaan GPG-avain
+### Haetaan GPG-avain
 
 ```
 rpm --import http://www.webmin.com/jcameron-key.asc
@@ -220,6 +220,8 @@ rpm --import http://www.webmin.com/jcameron-key.asc
 dnf install webmin
 ```
 
-Testataan vielä että Webmin toimii ok, siis portissa 10000. Huom! käytä muodossa https://xxx.xxx.xxx.x/24:10000
+Testataan vielä että Webmin toimii ok, siis portissa 10000. 
+
+Huom! käytä muodossa: https://xxx.xxx.xxx.x/24:10000
 
 # PHPadmin asennus
