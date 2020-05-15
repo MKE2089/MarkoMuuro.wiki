@@ -138,7 +138,7 @@ Huom: Portti 80 ei ole oletuksena auki, joten  reikä portille 80 puhkotaan myö
 
 .. ja lopuksi **"Submit"**
 
-Jatketaan seuraavaksi oainamalla **"Run the Installation"**. Asennusikkunassa annetaan seuraavat tiedot:
+Jatketaan seuraavaksi klikkaamalla **"Run the Installation"**. Asennusikkunassa annetaan seuraavat tiedot:
 
 | Kenttä | Asetus |
 | ------ | ------ |
