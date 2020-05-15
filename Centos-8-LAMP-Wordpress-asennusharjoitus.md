@@ -125,7 +125,7 @@ systemctl restart httpd
 
 Wordpress on asennettu, seuraavaksi ensikäynnistys selaimella osoitteessa **localhost**.
 
-Huom: Portti 80 ei ole oletuksena auki, joten  reikä portille 80 puhkotaan myöhemmin firewalld:n GUI:lla. Kun sivu latautuu localhostiin, tehdään admin-asetukset seuraavilla tiedoilla;
+Huom: Portti 80 ei ole oletuksena auki, joten  reikä portille 80 puhkotaan myöhemmin asennettavalla firewalld:n GUI:lla. Tehdään tässä ensin admin-asetukset seuraavilla tiedoilla;
 
 
 | Kenttä | Asetus |
@@ -150,3 +150,13 @@ Jatketaan seuraavaksi klikkaamalla **"Run the Installation"**. Asennusikkunassa 
 | Search Engine Visibilty | Rasti päälle (ei välttämättä vaikutusta) |
 
 Lopuksi **"Install Wordpress"** ja jos kaikki on ok saadaan **"Success"**-sivu, josta voi kirjautua sisään.
+
+# Asennetaan palomuuri, firewalld
+
+## Tehdään portille 80 ja Webmin:iä varten portille 10000 reiät
+
+Lopuksi asennetaan hallintatyäkalut Webmin ja PHPAdmin.
+
+# Webmin:in asennus
+
+# PHPAdmin:in asennus
