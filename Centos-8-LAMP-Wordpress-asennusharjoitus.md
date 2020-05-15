@@ -12,7 +12,7 @@ Käyttäjätunnus: markom (pääkäyttäjä)
 Salasana: Q2werty
 
 # Apache, MariaDB ja PHP-asennus
-Huom: tässä on käytetty seuraavaa ohjetta:
+Huom! Kaikki asennukset tehdään joko Sudo-oikeuksilla tai root:ina!  Tässä on käytetty seuraavaa ohjetta:
 ``` 
 Linuxhint: 
 
