@@ -161,7 +161,7 @@ Avataan firewalld:n graafinen liittymä ja RICH RULES-välilehdellä lisätään
 | ------ | ------ |
 | IPv4/IPv6 | IPv4 |
 
-Asennetaan hallintatyökalut **Webmin ** ja **PHPadmin**.
+Asennetaan hallintatyökalut **Webmin** ja **PHPadmin**.
 
 # Webmin:in asennus
 
