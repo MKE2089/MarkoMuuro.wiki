@@ -155,8 +155,14 @@ Lopuksi **"Install Wordpress"** ja jos kaikki on ok saadaan **"Success"**-sivu, 
 
 ## Tehdään portille 80 ja Webmin:iä varten portille 10000 reiät
 
-Lopuksi asennetaan hallintatyäkalut Webmin ja PHPAdmin.
+Avataan firewalld:n graafinen liittymä ja RICH RULES-välilehdellä lisätään uudet säännöt.
+
+| Kenttä | Asetus |
+| ------ | ------ |
+| IPv4/IPv6 | IPv4 |
+
+Asennetaan hallintatyökalut **Webmin ** ja **PHPadmin**.
 
 # Webmin:in asennus
 
-# PHPAdmin:in asennus
+# PHPadmin:in asennus
