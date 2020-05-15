@@ -222,6 +222,6 @@ dnf install webmin
 
 Testataan vielä että Webmin toimii ok, siis portissa 10000. 
 
-Huom! käytä muodossa: https://xxx.xxx.xxx.x/24:10000
+Huom! käytä muodossa: https://xxx.xxx.xxx.x:10000
 
 # PHPadmin asennus
