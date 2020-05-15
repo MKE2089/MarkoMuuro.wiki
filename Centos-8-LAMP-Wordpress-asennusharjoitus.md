@@ -163,7 +163,7 @@ Portti 80:
 | ------ | ------ |
 | IPv4/IPv6 | IPv4 |
 
-Testataan fyysisen koneen selaimella sivuston toimivuus, "ulkoapäin". Seuraavaksi tarvitaan Webmin:ille pääsy, joten puhkotaan sille reikä porttiin 10000.
+Testataan fyysisen koneen selaimella sivuston toimivuus, "ulkoapäin". Seuraavaksi tarvitaan Webmin:ille pääsy, joten puhkotaan sille samalla istunnolla reikä valmiiksi porttiin 10000.
 
 Portti 10000:
 | Kenttä | Asetus |
