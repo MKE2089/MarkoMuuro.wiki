@@ -1,5 +1,5 @@
 # Käyttöjärjestelmä
-Centos 8 64-bit, VMwaressa
+CentOS 8 64-bit, VMwaressa
 
 VMware-Open-Tools asennettu komennolla
 
@@ -14,7 +14,9 @@ Salasana: Q2werty
 # Apache, MariaDB ja PHP-asennus
 Huom: tässä on käytetty seuraavaa ohjetta:
 ``` 
-Linuxhint: How to install Wordpress on CentOS 8 (https://linuxhint.com/install_wordpress_centos8/)
+Linuxhint: 
+
+How to install Wordpress on CentOS 8 (https://linuxhint.com/install_wordpress_centos8/)
 
 ```
 Päivitetään DNF pakettien repot
@@ -23,7 +25,7 @@ Päivitetään DNF pakettien repot
 dnf makecache
 ```
 
-## Apache MariaDB PHP kerralla
+## Asennetaan Apache-MariaDB-PHP 
 
 ```
 dnf install mariadb mariadb-server httpd \
@@ -35,12 +37,7 @@ php-mysqlnd php-pecl-zip wget
 
 ```
 systemctl status httpd
-systemctl start httpd
-```
-
-Lisätään Apache järjestelmän käynnistykseen:
-
-```
+systemctl start http
 systemctl enable httpd
 ```
 
@@ -82,20 +79,16 @@ quit
 
 ## Wordpress:in lataus ja asennus
 
+Vaihdetaan kansioon www ja haetaan sinne Wordpress:in viimeisin paketti.
 ```
 cd /var/www
 wget https://wordpress.org/latest.tar.gz
 ```
 
-Puretaan paketti...
+Puretaan paketti ja siivotaan se samantein pois
 
 ```
 tar xvzf latest.tar.gz
-```
-
-...ja siivotaan samantein paketti pois
-
-```
 rm -v latest.tar.gz
 ```
 
@@ -105,7 +98,7 @@ Vaihdetaan **wordpress**-kansio ja sen sisällön omistajuus ja ryhmä Apachelle
 chown -Rf apache:apache ./wordpress/
 ```
 
-### Luodaan uusi Apachen konfiguraatiotiedosto **wordpress.conf** Wordpress:ille vi:llä
+### Luodaan uusi Apachen konfiguraatiotiedosto **wordpress.conf** Wordpress:ille nanolla tai vi:llä
 
 Lisätään seuraavat rivit:
 
@@ -130,9 +123,8 @@ systemctl restart httpd
 ```
 
 Wordpress on asennettu, seuraavaksi laukaistaan selaimella osoitteessa localhost.
-Huom: Portti 80 ei ole oletuksena auki joten "ulkoapäin" pääsy tehdään myöhemmin.
 
-Kun sivu latautuu tehdään, admin-asetukset seuraavilla tiedoilla;
+Huom: Portti 80 ei ole oletuksena auki joten "ulkoapäin" reikä portille 80 puhkotaan tmyöhemmin firewalld:n GUI:ssa. Kun sivu latautuu tehdään, admin-asetukset seuraavilla tiedoilla;
 
 
 | Kenttä | Asetus |
@@ -145,7 +137,7 @@ Kun sivu latautuu tehdään, admin-asetukset seuraavilla tiedoilla;
 
 .. ja lopuksi **"Submit"**
 
-Seuraavaksi muita vaihtoehtoja ei ole, joten "Run the Installation". Asennusikkunassa annetaan seuraavat tiedot:
+Jatketaan seuraavaksi oainamalla **"Run the Installation"**. Asennusikkunassa annetaan seuraavat tiedot:
 
 | Kenttä | Asetus |
 | ------ | ------ |
@@ -156,4 +148,4 @@ Seuraavaksi muita vaihtoehtoja ei ole, joten "Run the Installation". Asennusikku
 | Your Email | Valitsemasi sähköpostiosoite |
 | Search Engine Visibilty | Rasti päälle (ei välttämättä vaikutusta) |
 
-Lopuksi **"Install Wordpress"** ja jos kaikki on ok saat **"Success"**-sivun josta voi kirjautua sisään.
+Lopuksi **"Install Wordpress"** ja jos kaikki on ok saadaan **"Success"**-sivu, josta voi kirjautua sisään.
