@@ -122,9 +122,9 @@ Tallenetaan tiedosto ja käynnistetään Apache uusiksi.
 systemctl restart httpd
 ```
 
-Wordpress on asennettu, seuraavaksi laukaistaan selaimella osoitteessa localhost.
+Wordpress on asennettu, seuraavaksi ensikäynnistys selaimella osoitteessa **localhost**.
 
-Huom: Portti 80 ei ole oletuksena auki joten "ulkoapäin" reikä portille 80 puhkotaan tmyöhemmin firewalld:n GUI:ssa. Kun sivu latautuu tehdään, admin-asetukset seuraavilla tiedoilla;
+Huom: Portti 80 ei ole oletuksena auki, joten  reikä portille 80 puhkotaan myöhemmin firewalld:n GUI:lla. Kun sivu latautuu localhostiin, tehdään admin-asetukset seuraavilla tiedoilla;
 
 
 | Kenttä | Asetus |
