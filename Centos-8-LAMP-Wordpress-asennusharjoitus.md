@@ -16,10 +16,12 @@ Huom: tässä on käytetty seuraavaa ohjetta:
 ``` 
 Linuxhint: 
 
-How to install Wordpress on CentOS 8 (https://linuxhint.com/install_wordpress_centos8/)
+How to install Wordpress on CentOS 8
+
+https://linuxhint.com/install_wordpress_centos8/
 
 ```
-Päivitetään DNF pakettien repot
+Päivitetään DNF-pakettien repot
 
 ```
 dnf makecache
@@ -42,7 +44,7 @@ systemctl start http
 systemctl enable httpd
 ```
 
-ja MariaDB...
+ja MariaDB.
 
 ```
 systemctl status mariadb
@@ -222,6 +224,6 @@ dnf install webmin
 
 Testataan vielä että Webmin toimii ok, siis portissa 10000. 
 
-Huom! käytä muodossa: https://xxx.xxx.xxx.x:10000
+Huom! käytä muodossa: https://xxx.xxx.xxx.xxx:10000
 
 # PHPadmin asennus
