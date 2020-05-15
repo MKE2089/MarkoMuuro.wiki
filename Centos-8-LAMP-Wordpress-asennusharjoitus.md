@@ -34,6 +34,7 @@ php-mysqlnd php-pecl-zip wget
 ```
 
 ### Apachen ja MariaDB:n tila ja käynnistys
+Apache...
 
 ```
 systemctl status httpd
@@ -41,7 +42,7 @@ systemctl start http
 systemctl enable httpd
 ```
 
-Tehdään MariaDB:lle samat...
+ja MariaDB...
 
 ```
 systemctl status mariadb
