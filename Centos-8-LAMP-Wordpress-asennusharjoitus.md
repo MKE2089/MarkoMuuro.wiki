@@ -163,6 +163,8 @@ Portti 80:
 | ------ | ------ |
 | IPv4/IPv6 | IPv4 |
 
+Testataan fyysisellä koneen selaimella, "ulkoapäin", sivuston toimivuus.
+
 Portti 10000:
 | Kenttä | Asetus |
 | ------ | ------ |
@@ -170,6 +172,8 @@ Portti 10000:
 
 Asennetaan hallintatyökalut **Webmin** ja **PHPadmin**.
 
-# Webmin:in asennus
+# Webmin asennus
 
-# PHPadmin:in asennus
+Testataan vielä että Webmin toimii ok, portissa 10000.
+
+# PHPadmin asennus
