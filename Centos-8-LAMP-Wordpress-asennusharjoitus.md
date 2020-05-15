@@ -161,8 +161,8 @@ Portti 80:
 
 | Kenttä | Asetus |
 | ------ | ------ |
-|| Family | IPv4 |
-|Prioriteetti | 0 |
+| Family | IPv4 |
+| Prioriteetti | 0 |
 | Element| Portti, 80 |
 | Toiminto | Hyväksy |
 | Kohde | oma ip-alue/24 |
@@ -173,7 +173,7 @@ Portti 10000:
 | Kenttä | Asetus |
 | ------ | ------ |
 | Family | IPv4 |
-|Prioriteetti | 0 |
+| Prioriteetti | 0 |
 | Element| Portti, 10000 |
 | Toiminto | Hyväksy |
 | Kohde | oma ip-alue/24 |
@@ -218,6 +218,6 @@ rpm --import http://www.webmin.com/jcameron-key.asc
 dnf install webmin
 ```
 
-Testataan vielä että Webmin toimii ok, siis portissa 10000.
+Testataan vielä että Webmin toimii ok, siis portissa 10000. Huom! käytä https://...
 
 # PHPadmin asennus
