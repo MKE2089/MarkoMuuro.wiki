@@ -161,18 +161,62 @@ Portti 80:
 
 | Kenttä | Asetus |
 | ------ | ------ |
-| IPv4/IPv6 | IPv4 |
+|| Family | IPv4 |
+|Prioriteetti | 0 |
+| Element| Portti, 80 |
+| Toiminto | Hyväksy |
+| Kohde | oma ip-alue/24 |
 
 Testataan fyysisen koneen selaimella sivuston toimivuus, "ulkoapäin". Seuraavaksi tarvitaan Webmin:ille pääsy, joten puhkotaan sille samalla istunnolla reikä valmiiksi porttiin 10000.
 
 Portti 10000:
 | Kenttä | Asetus |
 | ------ | ------ |
-| IPv4/IPv6 | IPv4 |
+| Family | IPv4 |
+|Prioriteetti | 0 |
+| Element| Portti, 10000 |
+| Toiminto | Hyväksy |
+| Kohde | oma ip-alue/24 |
 
 Asennetaan hallintatyökalut **Webmin** ja **PHPadmin**.
 
 # Webmin asennus
+
+Huom! Käytetty tätä ohjetta:
+
+```
+Linuxize.com
+
+https://linuxize.com/post/how-to-install-webmin-on-centos-8/
+```
+
+### Tehdään uusi repo-tiedosto:
+
+```
+nano /etc/yum.repos.d/webmin.repo
+```
+
+Lisätään seuraavat rivit, tallennetaan ja suljetaan.
+
+```
+[Webmin]
+name=Webmin Distribution Neutral
+#baseurl=https://download.webmin.com/download/yum
+mirrorlist=https://download.webmin.com/download/yum/mirrorlist
+enabled=1
+```
+
+### Haetaaan GPG-avain
+
+```
+rpm --import http://www.webmin.com/jcameron-key.asc
+```
+
+### Asennetaan Webmin
+
+```
+dnf install webmin
+```
 
 Testataan vielä että Webmin toimii ok, siis portissa 10000.
 
