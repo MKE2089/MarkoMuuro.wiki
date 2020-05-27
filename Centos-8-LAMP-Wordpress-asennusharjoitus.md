@@ -226,4 +226,39 @@ Testataan vielä että Webmin toimii ok, siis portissa 10000.
 
 Huom! käytä muodossa: https://xxx.xxx.xxx.xxx:10000
 
+# BIND DNS Server
+
+Bind haettu ja asennettu Webmin:in kautta. Mitään asetuksia ei ole tehty.
+
 # PHPadmin asennus
+
+Käytetty ohje:
+
+Linuxhint:
+
+https://linuxhint.com/install_phpmyadmin_centos8/
+
+Luodaan Apche conf-tiedosto PHPMyAdmin:ille
+
+```
+vi /etc/httpd/conf.d/phpmyadmin.conf
+```
+
+Lisätään tiedostoon rivi:
+
+```
+Alias /phpmyadmin /var/www/phpMyAdmin-5.0.0-all-languages
+```
+Tallenetaan ja poistutaan. Käynnistetään Apache uudestaan.
+
+```
+systemctl restart httpd
+```
+
+Siirrytään selaimella osoitteeseen http://locahost/phpmyadmin/
+
+Käyttäjä: root
+
+Salasana: Ei ole
+
+Kun on päästy sisään tehdään salasanan vaihto ja kirjaudutaan uudestaan.
