@@ -61,3 +61,22 @@ docker run -dp 80:80 docker/getting-started
 ```
 
 Näin on saatu Dockerin esimerkki-kontti käynnistettyä ja todetaan että Docker ja kontti toimii ok.
+
+Sitten varsinaiseen asiaan, eli etsitään
+
+# Apache (hhtpd)-kontti Docker.hub:ista
+
+Kopiidaan sieltä työpöydälle komento 
+
+```
+docker pull httpd
+```
+
+Avataan PowerShell (varoiksi Administratorina) ja ajetaan em. komento siellä. Tehdään ilman Docker-tiedostoa.
+
+```
+$ docker run -dit --name my-apache-app -p 8080:80 -v "$PWD":/usr/local/apache2/htdocs/ httpd:2.4
+```
+
+
+
